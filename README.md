@@ -72,13 +72,10 @@
 
 ### 🔥 Streak Stats
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=D-B-Yesen-Binuwara&theme=radical" alt="GitHub Streak" />
+  <img src="https://streak-stats.demolab.com/?user=D-B-Yesen-Binuwara&theme=radical" alt="GitHub Streak"/>
 </p>
-
-
 
 ### 📈 Activity Graph
 <p align="center">
   <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=D-B-Yesen-Binuwara&theme=react-dark&area=true&hide_border=true" width="90%" alt="GitHub Activity Graph"/>
 </p>
-
